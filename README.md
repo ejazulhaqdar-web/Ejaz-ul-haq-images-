@@ -1,2 +1,2 @@
 # Ejaz-ul-haq-images-
-Picture 
+Picture <img src="07-friends-event.jpg">
