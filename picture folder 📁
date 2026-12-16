@@ -1,0 +1,2 @@
+<img src="pic28.jpg" onclick="openImg(this.src)">
+<img src="pic29.jpg" onclick="openImg(this.src)">
