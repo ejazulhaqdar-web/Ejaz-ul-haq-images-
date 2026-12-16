@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ejaz Ul Haq Dar | Personal Website</title>
+<meta name="description" content="Ejaz Ul Haq Dar - Ajk | Pak Army | Kashmir - Official Website, Gallery & Links">
+<link rel="icon" type="image/jpeg" href="pic3.jpg">
+<meta property="og:title" content="Ejaz Ul Haq Dar - Official Website">
+<meta property="og:description" content="Ajk | Pak Army | Kashmir - Click to see my Gallery & Links">
+<meta property="og:image" content="pic3.jpg">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Ejaz Ul Haq Dar","image":"pic3.jpg","jobTitle":"Pak Army","sameAs":["https://facebook.com/ejazulhaqdar","https://instagram.com/ejazulhaqdar","https://tiktok.com/@ejazulhaqdar"]}
+</script>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#f2f2f2;color:#111}
+.cover-box{height:280px;overflow:hidden;position:relative;background:#222}
+.cover-box img{width:100%;height:100%;object-fit:cover;display:block}
+.logo{position:absolute;top:15px;left:15px;color:white;font-weight:bold;font-size:20px;text-shadow:0 2px 5px black}
+.dots-btn{position:absolute;top:12px;right:15px;background:black;color:white;border:none;font-size:22px;width:40px;height:40px;border-radius:50%;cursor:pointer}
+.profile{text-align:center;margin-top:-75px;position:relative}
+.profile img{width:150px;height:150px;border-radius:50%;object-fit:cover;border:5px solid #00d4ff;background:#ccc}
+.profile h1{margin-top:10px;font-size:26px}
+.profile p{color:#007bff;font-weight:bold}
+.btns{display:flex;justify-content:center;gap:10px;margin:15px}
+.btn{padding:11px 22px;border-radius:25px;border:none;font-weight:bold;cursor:pointer}
+.follow{background:#00d4ff}
+.msg{background:#111;color:white}
+.box{max-width:850px;margin:15px auto;background:white;padding:18px;border-radius:15px}
+.box h2{color:#007bff;margin-bottom:10px}
+.link{display:block;background:#111;color:white;padding:14px;border-radius:12px;margin-bottom:10px;text-decoration:none;font-weight:bold}
+.gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.gallery img{width:100%;height:160px;object-fit:cover;border-radius:10px;background:#ddd;cursor:pointer}
+.wa{position:fixed;bottom:20px;right:20px;background:#25D366;color:white;width:55px;height:55px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:26px;text-decoration:none}
+#lightbox{display:none;position:fixed;inset:0;background:rgba(0,0,0,0.9);z-index:100;align-items:center;justify-content:center;flex-direction:column}
+#lightbox img{max-width:95%;max-height:85%}
+#lightbox p{color:white;margin-top:10px}
+</style>
+</head>
+<body>
+
+<div class="cover-box">
+<img src="pic2.jpg" alt="Cover">
+<div class="logo">EJAZ DAR ✨</div>
+<button class="dots-btn" onclick="alert('Setting')">⋮</button>
+</div>
+
+<div class="profile">
+<img src="pic3.jpg" alt="Ejaz">
+<h1>Ejaz Ul Haq Dar</h1>
+<p>Ajk | Pak Army | Kashmir</p>
+<div class="btns">
+<button class="btn follow" onclick="window.open('https://instagram.com/ejazulhaqdar')">+ Follow</button>
+<button class="btn msg" onclick="window.open('https://wa.me/923411699901')">💬 Message</button>
+</div>
+</div>
+
+<div class="box">
+<h2>About Me</h2>
+<p>Assalam-o-Alaikum! Mera naam Ejaz Ul Haq Dar hai, main Ajk Kashmir se hoon. Ye meri official website hai.</p>
+</div>
+
+<div class="box">
+<h2>My Gallery - Click To Open 📸 (25 Pictures)</h2>
+<div class="gallery">
+<img src="pic1.jpg" onclick="openImg(this.src)">
+<img src="pic2.jpg" onclick="openImg(this.src)">
+<img src="pic3.jpg" onclick="openImg(this.src)">
+<img src="pic4.jpg" onclick="openImg(this.src)">
+<img src="pic5.jpg" onclick="openImg(this.src)">
+<img src="pic6.jpg" onclick="openImg(this.src)">
+<img src="pic7.jpg" onclick="openImg(this.src)">
+<img src="pic8.jpg" onclick="openImg(this.src)">
+<img src="pic9.jpg" onclick="openImg(this.src)">
+<img src="pic10.jpg" onclick="openImg(this.src)">
+<img src="pic11.jpg" onclick="openImg(this.src)">
+<img src="pic12.jpg" onclick="openImg(this.src)">
+<img src="pic13.jpg" onclick="openImg(this.src)">
+<img src="pic14.jpg" onclick="openImg(this.src)">
+<img src="pic15.jpg" onclick="openImg(this.src)">
+<img src="pic16.jpg" onclick="openImg(this.src)">
+<img src="pic17.jpg" onclick="openImg(this.src)">
+<img src="pic18.jpg" onclick="openImg(this.src)">
+<img src="pic19.jpg" onclick="openImg(this.src)">
+<img src="pic20.jpg" onclick="openImg(this.src)">
+<img src="pic21.jpg" onclick="openImg(this.src)">
+<img src="pic22.jpg" onclick="openImg(this.src)">
+<img src="pic23.jpg" onclick="openImg(this.src)">
+<img src="pic24.jpg" onclick="openImg(this.src)">
+<img src="pic25.jpg" onclick="openImg(this.src)">
+</div>
+</div>
+
+<div class="box">
+<h2>My Links 🔗</h2>
+<a class="link" href="https://instagram.com/ejazulhaqdar" target="_blank">📸 Instagram ➡️</a>
+<a class="link" href="https://facebook.com/ejazulhaqdar" target="_blank">📘 Facebook ➡️</a>
+<a class="link" href="https://tiktok.com/@ejazulhaqdar" target="_blank">🎵 TikTok ➡️</a>
+<a class="link" href="https://wa.me/923411699901" target="_blank">💬 WhatsApp - 03411699901 ➡️</a>
+<a class="link" href="tel:+923411699901">📞 Call Me - 03411699901 ➡️</a>
+</div>
+
+<div class="box" style="text-align:center">
+<p>📍 Ajk Kashmir, Pakistan</p>
+<p>© 2026 Ejaz Ul Haq Dar All Copyright Reserved</p>
+</div>
+
+<a class="wa" href="https://wa.me/923411699901">💬</a>
+<div id="lightbox" onclick="this.style.display='none'"><img id="bigImg" src=""><p>Click kahi bhi karo band ho jayegi</p></div>
+<script>
+function openImg(s){document.getElementById('bigImg').src=s;document.getElementById('lightbox').style.display='flex'}
+document.querySelectorAll('.gallery img').forEach(function(im){im.onerror=function(){im.style.display='none'}})
+</script>
+</body>
+</html>
